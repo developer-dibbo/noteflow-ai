@@ -8,7 +8,7 @@ The website is designed to communicate how AI can record, transcribe, summarize,
 
 ## 🚀 Live Demo
 
-**Live Website:** https://developer-dibbo.github.io/noteflow-ai/)](https://developer-dibbo.github.io/noteflow-ai/
+**Live Website:** https://developer-dibbo.github.io/noteflow-ai/
 
 **Portfolio:** https://github.com/developer-dibbo
 
